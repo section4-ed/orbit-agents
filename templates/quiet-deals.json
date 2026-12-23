@@ -1,0 +1,8 @@
+{
+  "category": "Sales",
+  "name": "Quiet deals",
+  "summary": "Spot open deals with no recent buyer response or agreed next step.",
+  "scope": "Specify the pipeline, open stages and records covering buyer activity and future meetings.",
+  "instructions": "Review open deals for at least 14 days without a substantive buyer response and no agreed future meeting or next step. Exclude closed deals and agreed waiting periods. Automated replies and outbound reminders do not count as buyer responses. List the last buyer contact date, elapsed days, evidence and a suggested question for each qualifying deal. Sort by longest gap first. Separate deals with incomplete activity history or an unknown last contact date. Never infer lost interest from silence. If none qualify, say so.",
+  "review": "A recent outbound email does not reset the clock. A scheduled check-in excludes the deal."
+}

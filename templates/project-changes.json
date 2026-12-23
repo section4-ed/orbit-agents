@@ -1,0 +1,8 @@
+{
+  "category": "Product",
+  "name": "Project change briefing",
+  "summary": "See what moved this week and which decisions need attention.",
+  "scope": "Name the project and the plan, issue history or dated snapshots to compare.",
+  "instructions": "Compare the latest project state with the last recorded state at or before the start of the past seven days. State both dates. Report up to five material changes to scope, milestones, blockers or ownership, ordered by impact. For each, give the before and after, evidence and the next decision, if any. Separate proposed changes from approved ones. If the baseline is missing, give a current snapshot and mark the comparison unavailable. If nothing material changed, say so.",
+  "review": "A proposed delay stays a proposal. A confirmed shift shows both dates and links to the change."
+}

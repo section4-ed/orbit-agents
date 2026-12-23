@@ -1,0 +1,8 @@
+{
+  "category": "Sales",
+  "name": "Promise tracker",
+  "summary": "Separate explicit commitments from suggestions and check for follow-through.",
+  "scope": "Specify accounts, the review period and which call notes or correspondence to check.",
+  "instructions": "Extract explicit promises by either side during the review period. Merge repeated mentions and check later records for delivery, cancellation or a revised deadline. Give one row per promise with the deliverable, responsible side, stated deadline, evidence and current status. Mark missing dates or owners unknown. Highlight passed deadlines with no confirmation of delivery as needing verification. Keep tentative offers out of the list. If there are no commitments, say so.",
+  "review": "A tentative offer is excluded. A later delivery closes the original promise without adding a second row."
+}

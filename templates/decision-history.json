@@ -1,0 +1,8 @@
+{
+  "category": "Product",
+  "name": "Decision history",
+  "summary": "Trace a decision from the first proposal through later reversals.",
+  "scope": "Specify the question, date range and approved minutes or decision records.",
+  "instructions": "Build a dated timeline for the question. Label each entry proposed, decided, superseded or unresolved. Record the rationale, alternatives and decision owner only when the record supports them. Link reversals to the earlier decision and cite both. Lead with the current decision or explain why conflicting evidence leaves it unclear. End with open questions. Never infer approval from silence or the most recent comment.",
+  "review": "An unresolved objection remains visible. A later suggestion alone cannot overturn a recorded decision."
+}

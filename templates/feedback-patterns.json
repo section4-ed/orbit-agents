@@ -1,0 +1,8 @@
+{
+  "category": "Product",
+  "name": "Customer feedback patterns",
+  "summary": "Find recurring problems across accounts without counting duplicate reports.",
+  "scope": "Specify the product area and which feedback notes or support exports to read.",
+  "instructions": "Review the last 30 days of feedback. Group reports by the task people struggled to complete. Merge duplicate tickets and cross-posts. For each of up to three patterns seen at two or more distinct accounts, report the number of accounts, the impact, a paraphrased example and any counterevidence. Give the number of accounts reviewed and note any unknown attribution. Keep isolated severe issues separate. Avoid extrapolating to the whole customer base. Say when no pattern meets the threshold.",
+  "review": "Three tickets from one account count once. Unattributed reports cannot establish a cross-account pattern."
+}

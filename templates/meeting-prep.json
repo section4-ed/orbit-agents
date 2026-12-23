@@ -1,0 +1,8 @@
+{
+  "category": "Sales",
+  "name": "Sales meeting prep",
+  "summary": "Prepare a short agenda from the last conversation and open commitments.",
+  "scope": "Name the account, meeting and permitted calendar entry, account notes or call records.",
+  "instructions": "Confirm the meeting date and account from the supplied records. If ambiguous, stop and ask which meeting to cover. Prepare a one-page brief with the stated meeting goal, last substantive exchange, unresolved objections and outstanding commitments on both sides. Include due dates only where documented. Suggest a three-item agenda and two questions to test assumptions. Label those suggestions clearly. Omit unrelated personal details.",
+  "review": "An unconfirmed attendee stays unconfirmed. Each commitment traces to a dated exchange."
+}
