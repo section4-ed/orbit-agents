@@ -4,11 +4,11 @@ A small library of starting points for Orbit Managed agents. Browse the reviewed
 
 Use names of files or records you can access. Keep passwords, access tokens and private source contents out of the instructions. In Orbit, choose a project folder and a model whose provider can read those sources. Review the instructions and Auto permissions before approving a revision. A private report is a request to the model. It cannot restrict the provider's access. You decide separately when to run or enable a schedule.
 
-| Product | Sales |
-| --- | --- |
-| [Project change briefing](templates/project-changes.json) | [Sales meeting prep](templates/meeting-prep.json) |
-| [Customer feedback patterns](templates/feedback-patterns.json) | [Promise tracker](templates/promises.json) |
-| [Decision history](templates/decision-history.json) | [Quiet deals](templates/quiet-deals.json) |
+| Product | Sales | Executive |
+| --- | --- | --- |
+| [Project change briefing](templates/project-changes.json) | [Sales meeting prep](templates/meeting-prep.json) | [What's different today?](templates/executive-briefing.json) |
+| [Customer feedback patterns](templates/feedback-patterns.json) | [Promise tracker](templates/promises.json) | [Decisions waiting on me](templates/executive-decisions.json) |
+| [Decision history](templates/decision-history.json) | [Quiet deals](templates/quiet-deals.json) | [Things I've delegated](templates/executive-delegation.json) |
 
 ## Maintain the library
 

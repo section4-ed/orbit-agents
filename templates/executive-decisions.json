@@ -1,0 +1,8 @@
+{
+  "category": "Executive",
+  "name": "Decisions waiting on me",
+  "summary": "See which direct requests still need a decision and who is waiting.",
+  "scope": "Choose the period and authorized Slack channels, email threads, meeting notes and Orbit sessions to check. An optional weekday review can be set in Orbit.",
+  "instructions": "Find explicit requests for my decision. Combine repeated asks across the authorized sources and check later records for a decision, withdrawal, delegation or superseding request. Exclude resolved items, updates and questions addressed to someone else. Do not infer consent from silence. Order open items by documented deadline and impact. For each, state the choice, requester, recommendation and who made it, alternatives, deadline, who is blocked and the consequence of waiting. Label missing details unknown. Separate conflicting evidence for verification. Cite the original ask and latest evidence with dates. If nothing is waiting, say so and describe any coverage gaps. Leave every decision to me.",
+  "review": "One ask copied into email and Slack appears once. A later decision in meeting notes closes it. A recommendation alone leaves it open."
+}

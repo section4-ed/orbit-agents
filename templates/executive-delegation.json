@@ -1,0 +1,8 @@
+{
+  "category": "Executive",
+  "name": "Things I've delegated",
+  "summary": "Check what people and agents have delivered and what still needs verification.",
+  "scope": "Name the people or agents, period and permitted assignment records, status updates and deliverables. Choose a weekly review in Orbit if useful.",
+  "instructions": "Track only work I explicitly assigned to a person or agent. Merge repeated mentions and reconcile reassignment, changed dates and cancellation. For each item show the deliverable, current owner, agreed date or unknown, latest dated evidence and a suggested question for me. Put confirmed delays and overdue items first. A confirmed delivery closes the item even if it arrived late. Use confirmed delay only for open work with explicit evidence of a slip. Mark a passed date without proof of delivery overdue and unverified. Otherwise distinguish quiet, evidenced progress and delivery supported by the agreed result. A reminder, silence, or an agent run ending proves neither progress nor delivery. Cite the assignment and latest evidence. If no assignment can be verified, say so. Leave follow-up to me.",
+  "review": "A finished agent run with no deliverable stays unverified. A report shared by its owner can confirm delivery. A reminder does not establish progress."
+}
